@@ -53,3 +53,5 @@ def main() -> None:
         print("Invalid arguments."); sys.exit(1)
 
 if __name__ == "__main__": main()
+
+# Helper command note: uncheck support can be added with a "uncheck <habit> [YYYY-MM-DD]" subcommand.
